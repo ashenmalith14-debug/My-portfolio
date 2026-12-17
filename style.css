@@ -309,7 +309,6 @@ footer{
     border-radius: 6px;
     transition: 0.3s;
 }
-
 .project-link:hover {
     background: #e56700;
     transform: translateY(-3px);
