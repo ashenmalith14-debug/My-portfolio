@@ -300,3 +300,18 @@ footer{
     height: 100%;
     display: block;
 }
+.project-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff7900;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    background: #e56700;
+    transform: translateY(-3px);
+}
+
